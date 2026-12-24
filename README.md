@@ -8,6 +8,7 @@ Homebrew casks for Kevin Courbet's macOS applications.
 brew install --cask kevin-courbet/tap/key-remap
 ```
 
+If Homebrew prompts to trust the tap, run `brew trust kevin-courbet/tap` and re-run the install command.
 KeyRemap requires macOS 15 or later on Apple Silicon.
 
 ## Upgrade
